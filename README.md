@@ -2,8 +2,6 @@
 
 Application Flutter qui permet de s'inscrire à des événements et de les gérer avec une interface simple.
 
-COLLE TA CAPTURE ICI
-
 ## Fonctionnalités
 
 - Voir les événements à venir, chercher par titre ou lieu, filtrer par type
