@@ -1,6 +1,8 @@
-# flutter-event-app
+# Gestion d'événements
 
 Application Flutter qui permet de s'inscrire à des événements et de les gérer avec une interface simple.
+
+COLLE TA CAPTURE ICI
 
 ## Fonctionnalités
 
@@ -10,6 +12,12 @@ Application Flutter qui permet de s'inscrire à des événements et de les gére
 - Créer, modifier et supprimer un événement
 - Gérer les participants, avec un nombre de places limité
 
+## Technologies
+
+- Flutter et Dart
+- `shared_preferences` pour enregistrer les données sur l'appareil
+- `flutter_test` pour les tests
+
 Les données restent sur l'appareil : il n'y a ni serveur ni compte. Les inscriptions ne sont donc pas partagées entre plusieurs téléphones.
 
 ## Lancer le projet
@@ -17,10 +25,9 @@ Les données restent sur l'appareil : il n'y a ni serveur ni compte. Les inscrip
 Flutter 3.10 ou plus récent est nécessaire.
 
 ```bash
-flutter create . --project-name gestion_evenements --platforms web,android,ios
 flutter pub get
 flutter test
-flutter run -d chrome --web-port 5001
+flutter run -d chrome
 ```
 
 ## Structure
